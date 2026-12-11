@@ -15,10 +15,9 @@ Six ateliers dans une même application PHP avec MySQL et PDO.
 
 ```powershell
 Copy-Item .env.example .env
-docker compose up --build
 ```
 
-Choisissez un mot de passe local dans `.env`, puis ouvrez [l’application](http://localhost:8000). MySQL initialise les tables au premier démarrage. Les fichiers et les données MySQL restent dans des volumes Docker. Pour arrêter l’application, utilisez `docker compose down`.
+Choisissez un mot de passe local dans `.env`, lancez `docker compose up --build`, puis ouvrez [l’application](http://localhost:8000). MySQL initialise les tables au premier démarrage. Les fichiers et les données MySQL restent dans des volumes Docker. Pour arrêter l’application, utilisez `docker compose down`.
 
 ## Démarrage sans Docker
 

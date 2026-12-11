@@ -13,7 +13,7 @@ if (is_post()) {
     if (strlen($email) > 254 || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $errors['email'] = 'Saisissez une adresse e-mail valide.';
     }
-    if (!is_string($password) || strlen($password) > 72
+    if (!is_string($password) || strlen($password) > 72 || str_contains($password, "\0")
         || !preg_match('/^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{10,}$/D', $password)) {
         $errors['password'] = 'Utilisez au moins 10 caractères, une majuscule, une minuscule et un chiffre (72 octets maximum).';
     }
